@@ -1,0 +1,3 @@
+export const PRIVATE_ROUTES = [
+  "/dashboard",
+] as const;
